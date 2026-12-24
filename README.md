@@ -17,8 +17,8 @@ Second-hand clothes, recut into the shapes people wear now. Each piece is one of
 
 | Role | Responsible for |
 | --- | --- |
-| Co-founder, designer | Design, templates, buying base garments, making the clothes |
-| Co-founder, marketer | Quality check, photos, listings, shipping, social media, customer messages |
+| LORENZO Co-founder, designer | Design, templates, buying base garments, making the clothes |
+| LUCA Co-founder, marketer | Quality check, photos, listings, shipping, social media, customer messages |
 
 ## The website
 
